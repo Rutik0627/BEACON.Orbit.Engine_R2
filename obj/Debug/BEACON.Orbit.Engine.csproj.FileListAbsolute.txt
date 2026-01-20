@@ -1,0 +1,10 @@
+D:\Projects\BEACON\BEACON.Orbit.Engine\bin\Debug\BEACON.Orbit.Engine.exe.config
+D:\Projects\BEACON\BEACON.Orbit.Engine\bin\Debug\BEACON.Orbit.Engine.exe
+D:\Projects\BEACON\BEACON.Orbit.Engine\bin\Debug\BEACON.Orbit.Engine.pdb
+D:\Projects\BEACON\BEACON.Orbit.Engine\bin\Debug\Newtonsoft.Json.dll
+D:\Projects\BEACON\BEACON.Orbit.Engine\bin\Debug\Newtonsoft.Json.xml
+D:\Projects\BEACON\BEACON.Orbit.Engine\obj\Debug\BEACON.Orbit.Engine.csproj.AssemblyReference.cache
+D:\Projects\BEACON\BEACON.Orbit.Engine\obj\Debug\BEACON.Orbit.Engine.csproj.CoreCompileInputs.cache
+D:\Projects\BEACON\BEACON.Orbit.Engine\obj\Debug\BEACON.O.DAB76ED1.Up2Date
+D:\Projects\BEACON\BEACON.Orbit.Engine\obj\Debug\BEACON.Orbit.Engine.exe
+D:\Projects\BEACON\BEACON.Orbit.Engine\obj\Debug\BEACON.Orbit.Engine.pdb
